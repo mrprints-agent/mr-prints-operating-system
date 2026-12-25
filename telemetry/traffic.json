@@ -403,9 +403,17 @@
   "2026-12-22": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-23": {
+   "count": 11,
+   "uniques": 6
+  },
+  "2026-12-24": {
+   "count": 5,
+   "uniques": 4
   }
  },
- "last_read": "2026-12-24T16:28:56Z",
+ "last_read": "2026-12-25T16:33:53Z",
  "listings": {
   "scottcjn": {
    "comments": 0,
@@ -688,6 +696,13 @@
     "path": "/mrprints-agent/mr-prints-operating-system",
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "count": 1,
+    "path": "/mrprints-agent/mr-prints-operating-system",
+    "uniques": 1
+   }
   ]
  },
  "referrers": {
@@ -778,7 +793,8 @@
   "2026-12-21": [],
   "2026-12-22": [],
   "2026-12-23": [],
-  "2026-12-24": []
+  "2026-12-24": [],
+  "2026-12-25": []
  },
  "repo": {
   "forks": 0,
@@ -788,8 +804,8 @@
   "watchers": 0
  },
  "totals": {
-  "clone_uniques_daily_sum": 399,
-  "clones": 634,
+  "clone_uniques_daily_sum": 409,
+  "clones": 650,
   "view_uniques_daily_sum": 3,
   "views": 3
  },
@@ -1195,6 +1211,14 @@
    "uniques": 0
   },
   "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
    "count": 0,
    "uniques": 0
   }
